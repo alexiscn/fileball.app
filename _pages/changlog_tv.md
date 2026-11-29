@@ -8,7 +8,9 @@ locale: en
 
 # Changelog
 
-## **Version 1.0.34**
+## **Version 1.0.35**
+
+date: 2026-11-29 (build 83)
 
 - Fix: Resolved an issue where some subtitles appeared as squares
 - Fix: Resolved an issue preventing connection to Jellyfin
