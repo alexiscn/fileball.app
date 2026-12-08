@@ -8,6 +8,20 @@ locale: en
 
 # Changelog
 
+## **Version 1.4.15**
+
+- ADDED: Added Guangya Cloud Drive support
+- ADDED: Added EPUB, CBZ, MOBI, and AZW3 format support
+- ADDED: Added ISO format support
+- ADDED: Added file metadata retrieval for cloud audio playback
+- ADDED: Added progress bar thumbnails to the MPV player
+- IMPROVED: Upgraded MPV to 0.42.0 and FFmpeg to 8.1.3
+- IMPROVED: Upgraded VLC to 3.7.5
+- IMPROVED: Improved MPV player performance
+- IMPROVED: Improved MPV playback speed for SMB videos on macOS
+- FIXED: Fixed MPV unable to play Cloud 189 Drive WebDAV videos
+
+Note: We will end support for iOS 15 in future versions; this is the last version to support iOS 15
 
 ## **Version 1.4.14**
 

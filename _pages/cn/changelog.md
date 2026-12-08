@@ -10,8 +10,6 @@ locale: cn
 
 ## **Version 1.4.15**
 
-开发中...
-
 - 新增: 新增光鸭云盘支持
 - 新增: 新增 epub、cbz、mobi、azw3 格式支持
 - 新增: 新增 iso 格式支持
@@ -23,6 +21,7 @@ locale: cn
 - 优化: 优化 MPV 播放macOS上SMB视频速度
 - 修正: 修正 MPV 无法播放天翼云盘WebDAV视频的问题
 
+注意：在未来的版本中我们会停止对iOS 15的支持，这是最后支持iOS 15的版本
 
 ## **Version 1.4.14**
 
