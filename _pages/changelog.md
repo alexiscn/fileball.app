@@ -10,6 +10,8 @@ locale: en
 
 ## **Version 1.4.15**
 
+date: 2026-12-14 (build 287)
+
 - ADDED: Added Guangya Cloud Drive support
 - ADDED: Added EPUB, CBZ, MOBI, and AZW3 format support
 - ADDED: Added ISO format support

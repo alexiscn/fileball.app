@@ -10,6 +10,8 @@ locale: tw
 
 ## **Version 1.4.15**
 
+發布日期：2026-12-14 (build 287)
+
 - 新增：新增光鴨雲盤支援
 - 新增：新增 EPUB、CBZ、MOBI、AZW3 格式支援
 - 新增：新增 ISO 格式支援

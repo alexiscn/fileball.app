@@ -10,6 +10,8 @@ locale: cn
 
 ## **Version 1.4.15**
 
+发布日期：2026-12-14 (build 287)
+
 - 新增: 新增光鸭云盘支持
 - 新增: 新增 EPUB、CBZ、MOBI、AZW3 格式支持
 - 新增: 新增 ISO 格式支持
