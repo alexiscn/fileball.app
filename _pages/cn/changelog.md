@@ -19,6 +19,7 @@ locale: cn
 - 新增: 115新增 OAuth2.0 授权登录
 - 优化: 点击Emby 详情页直接播放视频
 - 优化: 优化115 refresh token 过期后无法重新授权的问题
+- 优化: 播放器界面适配 Liquid Glass
 - 修正: 修正MPV播放器播放WebDAV视频拖动进度条不显示缩略图的问题
 
 
