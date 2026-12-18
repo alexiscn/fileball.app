@@ -10,6 +10,8 @@ locale: en
 
 ## **Version 1.4.16**
 
+date: 2026-12-19 (build 288)
+
 - ADDED: Added external display casting support
 - ADDED: Added cloud file settings page
 - ADDED: Added thumbnail support for images, videos, and audio in cloud services
