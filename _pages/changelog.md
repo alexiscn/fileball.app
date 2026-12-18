@@ -8,6 +8,25 @@ locale: en
 
 # Changelog
 
+## **Version 1.4.16**
+
+- ADDED: Added external display casting support
+- ADDED: Added cloud file settings page
+- ADDED: Added thumbnail support for images, videos, and audio in cloud services
+- ADDED: Added studios display to Emby details page
+- ADDED: Added stills support to Emby details page
+- ADDED: Added local trailers support to Emby details page
+- ADDED: Added OAuth 2.0 authorization login for 115
+- ADDED: Added secondary subtitle support in MPV player
+- ADDED: Added support for common text formats in the text editor
+- IMPROVED: Play video directly by tapping on the Emby details page
+- IMPROVED: Adapted player interface for Liquid Glass
+- FIXED: Fixed thumbnails not showing when scrubbing the progress bar for WebDAV videos in MPV player
+- FIXED: Fixed an issue where 115 could not re-authorize after the refresh token expired
+- FIXED: Fixed TXT files opening in the reader by default
+- FIXED: Fixed square characters appearing when VLC loads certain SSA subtitles
+- FIXED: Fixed an issue where opening a file with Filebar only launched Filebar
+
 ## **Version 1.4.15**
 
 date: 2026-12-14 (build 287)
