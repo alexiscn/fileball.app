@@ -27,6 +27,8 @@ locale: en
 - FIXED: Fixed square characters appearing when VLC loads certain SSA subtitles
 - FIXED: Fixed an issue where opening a file with Filebar only launched Filebar
 
+Note: We will end support for iOS 15 in future versions; this is the last version to support iOS 15
+
 ## **Version 1.4.15**
 
 date: 2026-12-14 (build 287)
