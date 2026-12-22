@@ -50,6 +50,9 @@ The amount of data collected, the purposes, and the lawful bases for processing 
 | Google Drive | [Privacy Policy](https://policies.google.com/privacy) |
 | OneDrive | [Privacy](https://privacy.microsoft.com/en-gb/privacy) |
 | Box | [Privacy Notice](https://www.box.com/legal/privacypolicy) |
+| Trakt | [Privacy Policy](https://trakt.tv/privacy) |
+
+Filebar uses Trakt but is not endorsed or certified by Trakt.
 
 
 **Data Sharing with Third Parties**

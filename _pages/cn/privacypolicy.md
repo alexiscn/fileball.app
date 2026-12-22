@@ -49,6 +49,9 @@ Filebar是一款iOS的文件管理应用，支持音乐播放器、视频播放�
 | Google Drive | [隐私政策](https://policies.google.com/privacy) |
 | OneDrive | [隐私政策](https://privacy.microsoft.com/en-gb/privacy) |
 | Box | [隐私政策](https://www.box.com/legal/privacypolicy) |
+| Trakt | [隐私政策](https://trakt.tv/privacy) |
+
+Filebar 使用了 Trakt 服务，但未获得 Trakt 的背书或认证（Filebar uses Trakt but is not endorsed or certified by Trakt.）。
 
 **与第三方共享数据**
 
