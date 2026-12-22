@@ -7,7 +7,7 @@ locale: en
 ---
 
 **Last updated**  
-Oct 13 2022
+Dec 22 2026
 
 > This document is intended to explain or clarify the services provided by Filebar, possible subsequent changes to the terms are also subject to this document.
 
@@ -37,6 +37,10 @@ We reserve the right to address serious violations of these terms, including, bu
 **Cloud Service**
 
 We do not provide contents of cloud services, we do not provide media streaming service, cloud service(such as drives, emby) all implemented with their open API. Please do check its terms before using them.
+
+**Third-Party Services**
+
+Filebar uses Trakt but is not endorsed or certified by Trakt.
 
 **Refund**
 
