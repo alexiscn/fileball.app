@@ -7,7 +7,7 @@ locale: en
 ---
 
 **Last updated**  
-Oct 13 2022
+Dec 22 2026
 
 > This document is intended to explain or clarify the services provided by Filebar, possible subsequent changes to the terms are also subject to this document.
 
