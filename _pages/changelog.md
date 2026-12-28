@@ -8,6 +8,25 @@ locale: en
 
 # Changelog
 
+## **Version 1.4.17**
+
+- ADDED: Added Trakt support
+- ADDED: Added audiobook mode to the local reader
+- ADDED: Added document filtering to local files
+- ADDED: Added AirPlay support to the MPV player
+- ADDED: Added super-resolution support to the MPV player
+- ADDED: Added a switch for the new media UI in Lab
+- ADDED: Added extraction progress for extracting local archives
+- IMPROVED: Improved the loading speed of progress bar thumbnails
+- FIXED: Fixed an issue preventing some ISO files from playing in MPV
+- FIXED: Fixed incomplete Emby search results
+- FIXED: Fixed subtitles potentially being obscured when Liquid Glass is enabled
+- FIXED: Fixed an issue preventing audio on Baidu Netdisk from playing
+- FIXED: Fixed memory leaks when the MPV player plays certain videos
+- FIXED: Fixed square characters appearing when VLC loads ASS subtitles
+
+Note: We will end support for iOS 15 in future versions; this is the last version to support iOS 15
+
 ## **Version 1.4.16**
 
 date: 2026-12-19 (build 288)
