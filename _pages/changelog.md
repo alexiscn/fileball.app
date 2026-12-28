@@ -10,6 +10,8 @@ locale: en
 
 ## **Version 1.4.17**
 
+- ADDED: Added iPhone Duo support
+- ADDED: Added Plex support
 - ADDED: Added Trakt support
 - ADDED: Added audiobook mode to the local reader
 - ADDED: Added document filtering to local files
