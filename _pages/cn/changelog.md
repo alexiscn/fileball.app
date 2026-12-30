@@ -10,6 +10,8 @@ locale: cn
 
 ## **Version 1.4.17**
 
+发布日期：2026-12-30 (build 289)
+
 - 新增: 适配 iPhone Duo
 - 新增: 新增 Plex 支持
 - 新增: 新增Trakt功能

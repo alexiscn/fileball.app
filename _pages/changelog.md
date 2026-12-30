@@ -10,6 +10,8 @@ locale: en
 
 ## **Version 1.4.17**
 
+date: 2026-12-30 (build 289)
+
 - ADDED: Added iPhone Duo support
 - ADDED: Added Plex support
 - ADDED: Added Trakt support
