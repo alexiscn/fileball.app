@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Filebar — Trakt Sign In</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #ed1c24;
+      --accent-hover: #d4161e;
+      --border: rgba(0, 0, 0, 0.08);
+      --shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --border: rgba(255, 255, 255, 0.1);
+        --shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 380px;
+      padding: 32px 24px;
+      border-radius: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .spinner {
+      width: 32px;
+      height: 32px;
+      margin: 0 auto 20px;
+      border: 3px solid var(--border);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+
+    .spinner.hidden {
+      display: none;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 24px;
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover,
+    .btn:active {
+      background: var(--accent-hover);
+    }
+
+    noscript p {
+      margin-top: 16px;
+      margin-bottom: 0;
+      color: var(--accent);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div id="spinner" class="spinner" aria-hidden="true"></div>
+    <h1 id="title">Returning to Filebar…</h1>
+    <p id="message">If Filebar does not open automatically, tap the button below to continue.</p>
+    <a id="open-app" class="btn" href="filebox://">Open Filebar</a>
+    <noscript>
+      <p>JavaScript is required to complete Trakt sign-in automatically.</p>
+    </noscript>
+  </main>
+
+  <script>
+    (function () {
+      var lang = (navigator.language || "en").toLowerCase();
+      var isZhHant = lang.indexOf("zh-tw") === 0 || lang.indexOf("zh-hk") === 0 || lang.indexOf("zh-mo") === 0 || lang.indexOf("zh-hant") === 0;
+      var isZh = lang.indexOf("zh") === 0;
+
+      var copy = isZhHant
+        ? {
+            redirectTitle: "正在返回 Filebar…",
+            redirectMessage: "如果未自動跳轉回 Filebar，請點擊下方按鈕繼續完成登入。",
+            missingTitle: "Trakt 授權回調",
+            missingMessage: "未偵測到授權參數，請從 Filebar App 內重新發起 Trakt 登入。",
+            button: "打開 Filebar"
+          }
+        : isZh
+        ? {
+            redirectTitle: "正在返回 Filebar…",
+            redirectMessage: "如果未自动跳转回 Filebar，请点击下方按钮继续完成登录。",
+            missingTitle: "Trakt 授权回调",
+            missingMessage: "未检测到授权参数，请从 Filebar App 内重新发起 Trakt 登录。",
+            button: "打开 Filebar"
+          }
+        : {
+            redirectTitle: "Returning to Filebar…",
+            redirectMessage: "If Filebar does not open automatically, tap the button below to continue.",
+            missingTitle: "Trakt Authorization",
+            missingMessage: "No authorization parameters were found. Please start Trakt sign-in from the Filebar app.",
+            button: "Open Filebar"
+          };
+
+      var titleEl = document.getElementById("title");
+      var messageEl = document.getElementById("message");
+      var buttonEl = document.getElementById("open-app");
+      var spinnerEl = document.getElementById("spinner");
+
+      buttonEl.textContent = copy.button;
+
+      var searchParams = new URLSearchParams(window.location.search);
+      var allowedKeys = ["code", "state", "error", "error_description"];
+      var forwardedPairs = [];
+      var hasOAuthResult = false;
+
+      for (var i = 0; i < allowedKeys.length; i++) {
+        var key = allowedKeys[i];
+        if (searchParams.has(key)) {
+          var value = searchParams.get(key) || "";
+          forwardedPairs.push(encodeURIComponent(key) + "=" + encodeURIComponent(value));
+          if (key === "code" || key === "error") {
+            hasOAuthResult = true;
+          }
+        }
+      }
+
+      if (hasOAuthResult) {
+        var appUrl = "filebox://oauth-callback/trakt?" + forwardedPairs.join("&");
+        titleEl.textContent = copy.redirectTitle;
+        messageEl.textContent = copy.redirectMessage;
+        buttonEl.setAttribute("href", appUrl);
+        window.location.replace(appUrl);
+      } else {
+        spinnerEl.classList.add("hidden");
+        titleEl.textContent = copy.missingTitle;
+        messageEl.textContent = copy.missingMessage;
+        buttonEl.setAttribute("href", "filebox://");
+      }
+    })();
+  </script>
+</body>
+</html>
