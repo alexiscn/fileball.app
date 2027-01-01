@@ -10,6 +10,8 @@ locale: tw
 
 ## **Version 1.4.18**
 
+發布日期：2026-12-31 (build 290)
+
 - 修正：修正登入 Trakt 提示 invalid redirect uri 的問題
 
 ## **Version 1.4.17**

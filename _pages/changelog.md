@@ -10,6 +10,8 @@ locale: en
 
 ## **Version 1.4.18**
 
+date: 2026-12-31 (build 290)
+
 - FIXED: Fixed an issue where logging into Trakt would prompt "invalid redirect uri"
 
 ## **Version 1.4.17**

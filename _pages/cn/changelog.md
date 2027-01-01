@@ -10,6 +10,8 @@ locale: cn
 
 ## **Version 1.4.18**
 
+发布日期：2026-12-31 (build 290)
+
 - 修正: 修正登录Trakt提示invalid redirect uri的问题
 
 ## **Version 1.4.17**
